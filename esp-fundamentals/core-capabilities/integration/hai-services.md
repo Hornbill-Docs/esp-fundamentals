@@ -34,7 +34,7 @@ The primary difference in HAi Service providers is the geographic location where
 |Microsoft Azure (Customer Provided)|Premium|You can choose to provide credentials to your own registered Microsoft Azure account, which gives you full access to the Microsoft Azure AI services reporting, statistics and usage restrictions controls that the Microsoft Azure AI service provides.|
 
 :::note
-HAi Premium services (upcoming) will be available for free, on request, only while the HAi Services and features are available in the beta program, please talk to your account manager when these services become available.
+Access to HAi is currently by request only. This request can be made through the [Hornbill Success Portal](https://success.hornbill.com/hornbill) or by contacting your Hornbill customer success representative.
 :::
 
 ### Azure (Customer Provided)
