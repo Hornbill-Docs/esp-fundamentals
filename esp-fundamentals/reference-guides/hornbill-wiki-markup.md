@@ -165,6 +165,20 @@ The list of Hornbill color variables you can use is the following:
 * --hb-danger
 * --hb-success
 
+### Supported style properties
+
+The `style` attribute of a `<span>` tag supports the following properties. Any other property is ignored.
+
+| Property | Example |
+|----------|---------|
+| `color` | `color:red` |
+| `font-size` | `font-size:16px` |
+| `font-family` | `font-family:monospace` |
+| `font-weight` | `font-weight:bold` |
+| `font-style` | `font-style:italic` |
+| `line-height` | `line-height:1.5` |
+| `text-decoration` | `text-decoration:underline` |
+
 ### Text formatting examples
 
 | Markup        | Displayed as       |
@@ -175,6 +189,8 @@ The list of Hornbill color variables you can use is the following:
 | `<ins>underline</ins>` | <ins>underline</ins> |
 | `<span style="color:red;font-size:12px;font-family:monospace">font formatting such as color and font type</span>` |	<span style="color:red;font-size:12px;font-family:monospace">font formatting such as color and font type</span> |
 | `<span style="color:var(--hb-primary)">using Hornbill Color Variables</span>` |	<span style="color:red;font-size:12px;font-family:monospace">using Hornbill color variables</span> |
+| `<span style="text-decoration:underline">underline using a span</span>` | <span style="text-decoration:underline">underline using a span</span> |
+| `<span style="text-decoration:line-through">strike through using a span</span>` | <span style="text-decoration:line-through">strike through using a span</span> |
 
 ## Links
 
