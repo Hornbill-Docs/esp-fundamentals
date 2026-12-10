@@ -252,6 +252,12 @@ Both the legacy `Image:namespace` and `Media:namespace`  prefixes are supported 
     <img src="https://www.hornbill.com/images/logo.png" title="caption" width="200" alt="logo">
 </p>
 
+* This markup: `[[File:https://www.hornbill.com/images/logo.png|100px|caption]]`
+    would be displayed as:
+    <p align="left">
+    <img src="https://www.hornbill.com/images/logo.png" title="caption" width="100" alt="logo">
+</p>
+
 ### Images with links
 
 Images can also be linked to a URL.
