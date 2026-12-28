@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle">
+  <title>How a request reaches one customer's data</title>
+  <desc>A request arrives and an instance context is created. A security context is created inside it, and code runs inside both. The code can only reach customer A's database, search, files and cache. Customer B's data is not reachable.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#808080"/></marker></defs>
+  <rect x="10" y="10" width="205" height="96" rx="8" fill="#606060"/><text x="112" y="45" font-size="15" font-weight="600">1. Request arrives</text><text x="112" y="71" font-size="13">From a customer A user</text>
+  <rect x="258" y="10" width="205" height="96" rx="8" fill="#0065CB"/><text x="360" y="45" font-size="15" font-weight="600">2. Instance context</text><text x="360" y="71" font-size="13">No instance, no access</text>
+  <rect x="506" y="10" width="205" height="96" rx="8" fill="#0065CB"/><text x="608" y="45" font-size="15" font-weight="600">3. Security context</text><text x="608" y="71" font-size="13">Valid for this instance only</text>
+  <rect x="754" y="10" width="196" height="96" rx="8" fill="#0C4C8C"/><text x="852" y="45" font-size="15" font-weight="600">4. Code runs</text><text x="852" y="71" font-size="13">Only inside both contexts</text>
+  <g stroke="#808080" stroke-width="2.5" fill="none">
+    <path d="M215 58H255" marker-end="url(#arrow)"/><path d="M463 58H503" marker-end="url(#arrow)"/><path d="M711 58H751" marker-end="url(#arrow)"/>
+    <path d="M852 106V142H342V174" marker-end="url(#arrow)"/>
+  </g>
+  <rect x="10" y="178" width="664" height="252" rx="8" fill="none" stroke="#007ADB" stroke-width="3"/>
+  <rect x="10" y="178" width="664" height="40" rx="8" fill="#0065CB"/><text x="342" y="204" font-size="16" font-weight="600">Customer A's data</text>
+  <g fill="#0C4C8C"><rect x="26" y="234" width="150" height="116" rx="6"/><rect x="187" y="234" width="150" height="116" rx="6"/><rect x="348" y="234" width="150" height="116" rx="6"/><rect x="509" y="234" width="150" height="116" rx="6"/></g>
+  <g font-size="16" font-weight="600"><text x="101" y="268">Database</text><text x="262" y="268">Search</text><text x="423" y="268">Files</text><text x="584" y="268">Cache</text></g>
+  <g font-size="13"><text x="101" y="298">Own database</text><text x="101" y="318">Own accounts</text><text x="262" y="298">Own indexes</text><text x="262" y="318">Own account</text><text x="423" y="298">Own storage area</text><text x="423" y="318">Own access key</text><text x="584" y="298">Entries kept</text><text x="584" y="318">per instance</text></g>
+  <rect x="26" y="364" width="311" height="50" rx="6" fill="#0065CB"/><text x="181" y="385" font-size="13">Enforced by the platform and again</text><text x="181" y="403" font-size="13">by the database and search servers</text>
+  <rect x="348" y="364" width="311" height="50" rx="6" fill="#606060"/><text x="503" y="394" font-size="13">Enforced by the platform</text>
+  <rect x="726" y="178" width="224" height="252" rx="8" fill="none" stroke="#808080" stroke-width="2" stroke-dasharray="7 5"/>
+  <rect x="726" y="178" width="224" height="40" rx="8" fill="#606060"/><text x="838" y="204" font-size="16" font-weight="600">Customer B's data</text>
+  <rect x="742" y="262" width="192" height="104" rx="6" fill="#404040"/><text x="838" y="308" font-size="15" font-weight="600">Not reachable</text><text x="838" y="333" font-size="13">from customer A's context</text>
+</svg>

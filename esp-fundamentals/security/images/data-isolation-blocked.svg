@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">
+  <title>The database server refuses access to another customer's database</title>
+  <desc>A normal query for customer A's database, made with customer A's account, is allowed. If a software fault names customer B's database, the server refuses it, because customer A's account has no rights there.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#808080"/></marker></defs>
+  <rect x="10" y="10" width="170" height="40" rx="6" fill="#0065CB"/><text x="95" y="35" font-size="15" font-weight="600">Normal request</text>
+  <rect x="10" y="62" width="330" height="84" rx="8" fill="#0C4C8C"/><text x="175" y="98" font-size="15">Uses customer A's account</text><text x="175" y="122" font-size="15">Asks for customer A's database</text>
+  <rect x="10" y="184" width="170" height="40" rx="6" fill="#606060"/><text x="95" y="209" font-size="15" font-weight="600">Software fault</text>
+  <rect x="10" y="236" width="330" height="84" rx="8" fill="#404040" stroke="#808080" stroke-width="2"/><text x="175" y="272" font-size="15">Uses customer A's account</text><text x="175" y="296" font-size="15">Asks for customer B's database</text>
+  <rect x="400" y="10" width="200" height="310" rx="8" fill="#0065CB"/>
+  <text x="500" y="40" font-size="17" font-weight="600">Database server</text>
+  <text x="500" y="98">Account A has rights</text><text x="500" y="117">to database A</text>
+  <path d="M420 165H580" stroke="#85D2FF" stroke-width="1.5"/>
+  <text x="500" y="272">Account A has no rights</text><text x="500" y="291">to database B</text>
+  <g stroke="#808080" stroke-width="2.5" fill="none"><path d="M340 104H397" marker-end="url(#arrow)"/><path d="M340 278H397" marker-end="url(#arrow)"/><path d="M600 104H747" marker-end="url(#arrow)"/><path d="M600 278H636"/></g>
+  <rect x="628" y="88" width="88" height="32" rx="16" fill="#0C4C8C"/><text x="672" y="109" font-size="14" font-weight="600">Allowed</text>
+  <rect x="636" y="258" width="88" height="40" rx="6" fill="#404040" stroke="#808080" stroke-width="2"/><text x="680" y="283" font-size="14" font-weight="600">Refused</text>
+  <rect x="750" y="62" width="200" height="84" rx="8" fill="#0C4C8C"/><text x="850" y="109" font-size="15" font-weight="600">Customer A's database</text>
+  <rect x="750" y="236" width="200" height="84" rx="8" fill="#606060"/><text x="850" y="274" font-size="15" font-weight="600">Customer B's database</text><text x="850" y="298">Never reached</text>
+</svg>

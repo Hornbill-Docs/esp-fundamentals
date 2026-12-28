@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle">
+  <title>Platform code runs inside two contexts</title>
+  <desc>The instance context is the outer boundary and decides whose data can be reached. The security context sits inside it and decides what the account can do. Platform code runs inside both, and reaches only that instance's data.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#808080"/></marker></defs>
+  <rect x="10" y="10" width="940" height="310" rx="8" fill="none" stroke="#007ADB" stroke-width="3"/>
+  <rect x="10" y="10" width="940" height="48" rx="8" fill="#0065CB"/>
+  <text x="480" y="40" font-size="17"><tspan font-weight="600">Instance context</tspan><tspan dx="10" font-size="15">Whose data is this?</tspan></text>
+  <rect x="34" y="82" width="530" height="214" rx="8" fill="none" stroke="#808080" stroke-width="2.5"/>
+  <rect x="34" y="82" width="530" height="46" rx="8" fill="#606060"/>
+  <text x="299" y="111" font-size="16"><tspan font-weight="600">Security context</tspan><tspan dx="10" font-size="14">Who is asking, and what can they do?</tspan></text>
+  <rect x="58" y="152" width="482" height="120" rx="6" fill="#0C4C8C"/>
+  <text x="299" y="206" font-size="17" font-weight="600">Platform code</text>
+  <text x="299" y="232">Runs inside both contexts</text>
+  <path d="M540 212H637" stroke="#808080" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="640" y="82" width="286" height="214" rx="8" fill="#0C4C8C"/>
+  <text x="783" y="122" font-size="16" font-weight="600">This instance's data</text>
+  <g font-size="15"><text x="783" y="160">Database</text><text x="783" y="192">Search</text><text x="783" y="224">Files</text><text x="783" y="256">Cache</text></g>
+</svg>
