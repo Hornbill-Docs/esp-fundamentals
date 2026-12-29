@@ -17,7 +17,7 @@ Isolation is part of the platform's architecture. It isn't something each applic
 * **Each customer has their own database.** Customers' records are never mixed in the same tables.
 * **The database and search servers enforce the separation too.** Each instance has its own accounts, which have no rights to any other customer's data. If our own code asked for the wrong customer's database, the database server would refuse.
 * **Working across instances is the exception.** It's reserved for specific platform management tasks, such as creating an instance.
-* **It all runs on a private network that only Hornbill controls.** We own and run the network ourselves, and customer data can't be reached directly from the internet without going through the firewalls that Hornbill also operates and controls.
+* **It all runs on a private network that only Hornbill controls.** We run the network ourselves, and customer data can't be reached directly from the internet without going through the firewalls that Hornbill also operates and controls.
 
 ## Approaches to Isolation
 
@@ -121,9 +121,9 @@ The platform keeps some data in memory to improve performance. Each entry is sto
 
 The controls above keep customers apart from each other. Around them is another boundary, which protects the platform from the outside: a secure private network that Hornbill, and only Hornbill, controls.
 
-This isn't a virtual network rented from a public cloud provider. We run Hornbill on our own dedicated infrastructure, so there's no cloud provider's network layer shared with other companies:
+This isn't a virtual network rented from a public cloud provider. We run Hornbill on dedicated infrastructure that we manage ourselves, so there's no cloud provider's network layer shared with other companies:
 
-* **We own and run the network.** That includes the firewalls, gateways, switches and cabling in each of our private networks.
+* **We control and run the network.** That includes the firewalls, gateways, switches and cabling in each of our private networks.
 * **We control physical access.** Nobody can reach the equipment without access to our racks.
 * **We watch for changes.** All devices, ports and connections on the network are monitored.
 * **There's no direct way in from the internet.** The platform's live databases, search servers, file storage and cache can't be reached from outside. Requests have to come through the firewalls that Hornbill operates and controls, and then through our front-end servers. If you choose to use [Direct Database Access](/esp-fundamentals/core-capabilities/direct-database-access), you connect to a separate copy of your own data, not to the live database.
